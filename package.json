@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "y": "^0.3.2"
+  },
+  "scripts": {
+    "built": "npm install --prefix Backend && npm install --prefix Portal && npm build --prefix Portal",
+    "start":"npm run start --prefix Backend"
+  }
+}
