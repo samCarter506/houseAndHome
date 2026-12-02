@@ -8,7 +8,6 @@ const express = require("express");
 const session = require("client-sessions");
 const mongoose = require("mongoose");
 const cors = require("cors");
-
 const env = require('./config/envFile')
 
 const {connectRedis} = require("./middleware/RedisServer");
@@ -21,9 +20,22 @@ const PaymentController = require("./Controllers/PaymentController");
 const app = express();
 const PORT = env.PORT || 9000;
 const DB_URL = env.MONGODB_URI;
+
+
+
 // =====================================================
 // ENVIRONMENT VALIDATION
 // =====================================================
+
+
+if(env.NODE_ENV ==="production")
+{
+   app.use(express.static(path.join(__dirname,"../Portal/dist")))
+
+   app.get("/{*any}",(req,res)=>{
+    res.sendFile(path.join(__dirname,"../Portal","dist","index.html"))
+   })
+}
 
 if (!env.SESSION_KEY) {
     throw new Error(
@@ -153,6 +165,7 @@ const clientPaymentFeeRoutes = require("./Routes/ClientPaymentFeeRoutes");
 const Payment = require("./Routes/PaymentRouter");
 const stats = require("./Routes/StatsRouter");
 const reports = require("./Routes/ReportRouter");
+const path = require("path");
 
 // =====================================================
 // QUESTIONNAIRE ROUTES
