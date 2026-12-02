@@ -1,0 +1,252 @@
+.payment-page {
+    min-height: 100vh;
+    background: var(--house-background, #f6f9fc);
+    padding: 60px 20px;
+}
+
+.payment-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.payment-header {
+    width: 100%;
+    max-width: 720px;
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.payment-eyebrow {
+    color: var(--house-primary, #1976d2);
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.payment-title {
+    color: var(--house-text, #102a43);
+    font-weight: 700;
+}
+
+.payment-subtitle {
+    color: var(--house-muted, #607d8b);
+    line-height: 1.7;
+}
+
+.payment-alert {
+    width: 100%;
+    max-width: 650px;
+    margin-bottom: 20px;
+}
+
+.payment-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 40px;
+    border-radius: 20px;
+    background: #ffffff;
+    border: 1px solid #e3edf7;
+    box-shadow: 0 15px 40px rgba(16, 42, 67, 0.08);
+}
+
+.payment-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 20px;
+
+    background: var(
+        --house-primary-light,
+        #eaf4ff
+    );
+
+    color: var(
+        --house-primary,
+        #1976d2
+    );
+}
+
+.payment-icon svg {
+    font-size: 32px;
+}
+
+.payment-card-title {
+    color: var(
+        --house-text,
+        #102a43
+    );
+
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.payment-card-description {
+    color: var(
+        --house-muted,
+        #607d8b
+    );
+
+    line-height: 1.7;
+}
+
+.payment-divider {
+    margin: 28px 0 !important;
+}
+
+.payment-details {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.payment-detail-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    color: var(
+        --house-muted,
+        #607d8b
+    );
+}
+
+.payment-value {
+    color: var(
+        --house-text,
+        #102a43
+    );
+
+    font-weight: 600;
+    text-align: right;
+}
+
+.total-row {
+    padding-top: 20px;
+    border-top: 1px solid #e8eef4;
+}
+
+.payment-amount {
+    color: var(
+        --house-primary-dark,
+        #0d47a1
+    );
+
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.payment-status {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: 28px;
+    padding: 14px 16px;
+
+    border-radius: 10px;
+    background: #f6f9fc;
+
+    color: var(
+        --house-muted,
+        #607d8b
+    );
+}
+
+.payment-status strong {
+    color: var(
+        --house-text,
+        #102a43
+    );
+}
+
+.payment-button {
+    margin-top: 28px !important;
+    min-height: 52px !important;
+
+    border-radius: 10px !important;
+
+    background: var(
+        --house-primary,
+        #1976d2
+    ) !important;
+
+    text-transform: none !important;
+    font-size: 1rem !important;
+    font-weight: 700 !important;
+}
+
+.payment-button:hover {
+    background: var(
+        --house-primary-dark,
+        #0d47a1
+    ) !important;
+}
+
+.payment-security {
+    margin-top: 20px;
+    color: var(
+        --house-muted,
+        #607d8b
+    );
+}
+
+.back-button {
+    margin-top: 20px !important;
+    color: var(
+        --house-primary,
+        #1976d2
+    ) !important;
+
+    text-transform: none !important;
+}
+
+.payment-loading {
+    min-height: 300px;
+    width: 100%;
+    max-width: 650px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 20px;
+
+    border-radius: 20px;
+}
+
+@media (max-width: 600px) {
+    .payment-page {
+        padding: 35px 15px;
+    }
+
+    .payment-card {
+        padding: 25px 20px;
+    }
+
+    .payment-title {
+        font-size: 2rem;
+    }
+
+    .payment-detail-row {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .payment-value {
+        text-align: left;
+    }
+
+    .payment-status {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+}

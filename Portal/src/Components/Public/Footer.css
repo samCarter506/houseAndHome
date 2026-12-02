@@ -1,0 +1,451 @@
+/* =========================================
+   FOOTER
+========================================= */
+
+.footer {
+    position: relative;
+    margin-top: 80px;
+    background: #10233c;
+    color: #ffffff;
+    overflow: hidden;
+}
+
+
+/* =========================================
+   TOP ACCENT
+========================================= */
+
+.footer::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(
+        90deg,
+        #1976d2,
+        #42a5f5,
+        #1976d2
+    );
+}
+
+
+/* =========================================
+   MAIN FOOTER
+========================================= */
+
+.footer-main {
+    padding-top: 70px;
+    padding-bottom: 65px;
+}
+
+
+/* =========================================
+   BRAND
+========================================= */
+
+.footer-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.footer-brand-icon {
+    color: #42a5f5;
+    font-size: 36px !important;
+}
+
+.footer-brand-name {
+    font-weight: 700 !important;
+    letter-spacing: -0.5px;
+}
+
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.footer-description {
+    max-width: 430px;
+    color: #cfd8dc;
+    line-height: 1.8 !important;
+    margin-bottom: 25px !important;
+}
+
+
+/* =========================================
+   SOCIAL MEDIA
+========================================= */
+
+.footer-socials {
+    display: flex;
+    gap: 9px;
+}
+
+.social-button {
+    width: 42px;
+    height: 42px;
+
+    color: #ffffff !important;
+
+    background: rgba(255, 255, 255, 0.08) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease,
+        border-color 0.25s ease !important;
+}
+
+.social-button:hover {
+    background: #1976d2 !important;
+
+    border-color: #1976d2 !important;
+
+    transform: translateY(-4px);
+}
+
+
+/* =========================================
+   HEADINGS
+========================================= */
+
+.footer-heading {
+    position: relative;
+
+    font-size: 1.1rem !important;
+    font-weight: 700 !important;
+
+    margin-bottom: 20px !important;
+
+    color: #ffffff;
+}
+
+
+/* Small heading underline */
+
+.footer-heading::after {
+    content: "";
+
+    display: block;
+
+    width: 35px;
+    height: 3px;
+
+    margin-top: 8px;
+
+    background: #1976d2;
+
+    border-radius: 10px;
+}
+
+
+/* =========================================
+   QUICK LINKS
+========================================= */
+
+.footer-link {
+    width: fit-content;
+
+    color: #cfd8dc;
+
+    text-decoration: none;
+
+    font-size: 0.95rem;
+
+    transition:
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.footer-link:hover {
+    color: #42a5f5;
+
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   SERVICES
+========================================= */
+
+.footer-service {
+    color: #cfd8dc;
+
+    font-size: 0.95rem !important;
+
+    transition:
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.footer-service:hover {
+    color: #42a5f5;
+
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact-item,
+.contact-link {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    color: #cfd8dc;
+}
+
+.contact-item svg,
+.contact-link svg {
+    color: #42a5f5;
+
+    flex-shrink: 0;
+}
+
+.contact-item p,
+.contact-link p {
+    font-size: 0.95rem;
+}
+
+.contact-link {
+    text-decoration: none;
+
+    transition:
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.contact-link:hover {
+    color: #42a5f5;
+
+    transform: translateX(4px);
+}
+
+
+/* =========================================
+   DIVIDER
+========================================= */
+
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+
+/* =========================================
+   NEWSLETTER
+========================================= */
+
+.newsletter {
+    padding: 50px 0;
+
+    text-align: center;
+}
+
+.newsletter-title {
+    font-weight: 700 !important;
+
+    margin-bottom: 8px !important;
+}
+
+.newsletter-description {
+    color: #cfd8dc;
+
+    margin-bottom: 25px !important;
+}
+
+
+/* =========================================
+   NEWSLETTER FORM
+========================================= */
+
+.newsletter-form {
+    width: 100%;
+
+    max-width: 600px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================
+   EMAIL INPUT
+========================================= */
+
+.newsletter-input {
+    background: #ffffff;
+
+    border-radius: 8px;
+}
+
+.newsletter-input .MuiOutlinedInput-root {
+    border-radius: 8px;
+}
+
+.newsletter-input .MuiOutlinedInput-root:hover fieldset {
+    border-color: #42a5f5;
+}
+
+.newsletter-input .MuiOutlinedInput-root.Mui-focused fieldset {
+    border-color: #1976d2;
+
+    border-width: 2px;
+}
+
+
+/* =========================================
+   SUBSCRIBE BUTTON
+========================================= */
+
+.subscribe-button {
+    min-width: 135px;
+
+    min-height: 56px;
+
+    padding: 0 28px !important;
+
+    font-weight: 600 !important;
+
+    text-transform: none !important;
+
+    border-radius: 8px !important;
+
+    box-shadow: none !important;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease !important;
+}
+
+.subscribe-button:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 20px rgba(25, 118, 210, 0.35) !important;
+}
+
+
+/* =========================================
+   BOTTOM FOOTER
+========================================= */
+
+.footer-bottom {
+    padding: 25px 0;
+
+    text-align: center;
+}
+
+.copyright {
+    color: #b0bec5;
+
+    font-size: 0.9rem !important;
+}
+
+.powered-by {
+    color: #90a4ae;
+
+    font-size: 0.8rem !important;
+
+    margin-top: 8px !important;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .footer-main {
+        padding-top: 60px;
+
+        padding-bottom: 50px;
+    }
+
+    .footer-description {
+        max-width: 100%;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .footer {
+        margin-top: 60px;
+    }
+
+    .footer-main {
+        padding-top: 50px;
+
+        padding-bottom: 45px;
+    }
+
+    .footer-brand-name {
+        font-size: 1.35rem !important;
+    }
+
+    .footer-description {
+        font-size: 0.92rem !important;
+
+        line-height: 1.7 !important;
+    }
+
+    .footer-heading {
+        margin-bottom: 16px !important;
+    }
+
+    .newsletter {
+        padding: 40px 0;
+    }
+
+    .newsletter-title {
+        font-size: 1.45rem !important;
+    }
+
+    .newsletter-description {
+        font-size: 0.9rem !important;
+
+        line-height: 1.6 !important;
+    }
+
+    .newsletter-form {
+        width: 100%;
+    }
+
+    .subscribe-button {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        padding: 22px 0;
+    }
+
+    .copyright {
+        font-size: 0.8rem !important;
+
+        line-height: 1.6 !important;
+    }
+
+    .powered-by {
+        font-size: 0.72rem !important;
+
+        line-height: 1.6 !important;
+    }
+
+    .powered-by span {
+        display: none;
+    }
+}

@@ -1,0 +1,352 @@
+/* =========================================================
+   QUESTIONNAIRE PAGE
+   ========================================================= */
+
+.questionnaire-page {
+    min-height: 100vh;
+    padding: 32px 0 48px;
+    background:
+        radial-gradient(circle at top left, rgba(25, 118, 210, 0.08), transparent 32rem),
+        linear-gradient(180deg, #f6f8fc 0%, #eef2f7 100%);
+}
+
+.questionnaire-page--centered {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+}
+
+.questionnaire-container {
+    width: 100%;
+}
+
+
+/* =========================================================
+   CARD
+   ========================================================= */
+
+.questionnaire-card {
+    overflow: hidden;
+    border: 1px solid rgba(15, 23, 42, 0.07);
+    border-radius: 24px !important;
+    background: #fff;
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.09) !important;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.questionnaire-hero {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 38px 42px 32px;
+    background:
+        linear-gradient(135deg, #0d47a1 0%, #1565c0 55%, #1976d2 100%);
+    color: #fff;
+}
+
+.questionnaire-hero-content {
+    min-width: 0;
+}
+
+.questionnaire-eyebrow {
+    display: inline-block;
+    margin-bottom: 8px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    opacity: 0.8;
+}
+
+.questionnaire-title {
+    margin: 0 !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em !important;
+}
+
+.questionnaire-description {
+    max-width: 760px;
+    margin-top: 12px !important;
+    line-height: 1.7 !important;
+    color: rgba(255, 255, 255, 0.82);
+}
+
+.questionnaire-save-status {
+    display: inline-flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.1);
+    font-size: 0.78rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.questionnaire-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.55);
+}
+
+.questionnaire-status-dot--saving {
+    animation: questionnaire-pulse 1.2s infinite;
+    background: #ffca28;
+}
+
+.questionnaire-status-dot--saved {
+    background: #66bb6a;
+}
+
+
+/* =========================================================
+   PROGRESS
+   ========================================================= */
+
+.questionnaire-progress-section {
+    padding: 26px 42px 0;
+    border-bottom: 1px solid #edf0f4;
+}
+
+
+/* =========================================================
+   CONTENT
+   ========================================================= */
+
+.questionnaire-content {
+    padding: 34px 42px 18px;
+}
+
+.questionnaire-questions {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.questionnaire-question {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 18px;
+    padding: 22px;
+    border: 1px solid #e7ebf1;
+    border-radius: 16px;
+    background: #fff;
+    transition:
+        border-color 160ms ease,
+        box-shadow 160ms ease,
+        transform 160ms ease;
+}
+
+.questionnaire-question:hover {
+    border-color: #c9d8ea;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+    transform: translateY(-1px);
+}
+
+.questionnaire-question-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    background: #eaf2fc;
+    color: #1565c0;
+    font-size: 0.78rem;
+    font-weight: 800;
+}
+
+.questionnaire-question-body {
+    min-width: 0;
+}
+
+.questionnaire-loading {
+    display: flex;
+    min-height: 220px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.questionnaire-alert {
+    border-radius: 12px !important;
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.questionnaire-footer {
+    padding: 22px 42px 30px;
+    border-top: 1px solid #edf0f4;
+    background: #fbfcfe;
+}
+
+.questionnaire-submit-hint {
+    margin-top: 14px !important;
+    text-align: center;
+    font-size: 0.8rem !important;
+    color: #64748b !important;
+}
+
+.questionnaire-operation-status {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+
+/* =========================================================
+   EMPTY / ERROR STATES
+   ========================================================= */
+
+.questionnaire-state {
+    padding: 40px;
+}
+
+.questionnaire-state-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 40px !important;
+    border: 1px solid #e5eaf0;
+    border-radius: 20px !important;
+    background: #fff;
+    box-shadow: 0 16px 45px rgba(15, 23, 42, 0.08) !important;
+}
+
+.questionnaire-state-title {
+    text-align: center;
+}
+
+.questionnaire-state-text {
+    max-width: 480px;
+    line-height: 1.7 !important;
+}
+
+.questionnaire-empty-icon {
+    display: grid;
+    width: 58px;
+    height: 58px;
+    place-items: center;
+    border-radius: 16px;
+    background: #eaf2fc;
+    color: #1565c0;
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+.questionnaire-primary-button {
+    min-width: 130px;
+    border-radius: 10px !important;
+    padding: 10px 22px !important;
+    font-weight: 700 !important;
+    text-transform: none !important;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+    .questionnaire-page {
+        padding: 18px 0 32px;
+    }
+
+    .questionnaire-hero {
+        padding: 30px 28px 26px;
+    }
+
+    .questionnaire-progress-section,
+    .questionnaire-content,
+    .questionnaire-footer {
+        padding-left: 28px;
+        padding-right: 28px;
+    }
+}
+
+@media (max-width: 600px) {
+    .questionnaire-page {
+        padding: 0;
+        background: #f6f8fc;
+    }
+
+    .questionnaire-card {
+        border-radius: 0 !important;
+        border-right: 0;
+        border-left: 0;
+        box-shadow: none !important;
+    }
+
+    .questionnaire-hero {
+        flex-direction: column;
+        padding: 26px 20px 24px;
+    }
+
+    .questionnaire-title {
+        font-size: 1.8rem !important;
+    }
+
+    .questionnaire-save-status {
+        align-self: flex-start;
+    }
+
+    .questionnaire-progress-section,
+    .questionnaire-content,
+    .questionnaire-footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .questionnaire-progress-section {
+        padding-top: 20px;
+    }
+
+    .questionnaire-content {
+        padding-top: 24px;
+    }
+
+    .questionnaire-question {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    .questionnaire-question-number {
+        width: 34px;
+        height: 34px;
+        border-radius: 9px;
+    }
+
+    .questionnaire-state-card {
+        margin: 16px;
+        padding: 28px 20px !important;
+    }
+}
+
+@keyframes questionnaire-pulse {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.45;
+        transform: scale(0.85);
+    }
+}

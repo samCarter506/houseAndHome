@@ -1,0 +1,441 @@
+/* ======================================================
+   PAYMENT FEES PAGE
+   ====================================================== */
+
+.payment-fees-page {
+    width: 100%;
+    min-height: 100%;
+    padding-bottom: 32px;
+}
+
+
+/* ======================================================
+   HEADER
+   ====================================================== */
+
+.payment-fees-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.payment-fees-title {
+    font-size: 28px !important;
+    font-weight: 700 !important;
+    color: #172033;
+}
+
+.payment-fees-subtitle {
+    margin-top: 4px !important;
+    color: #6b7280;
+    font-size: 14px !important;
+}
+
+.payment-fees-title-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eef4ff;
+    color: #3157d5;
+}
+
+.payment-fees-title-icon svg {
+    font-size: 23px;
+}
+
+.payment-fees-refresh-button {
+    height: 40px !important;
+    border-color: #d9dee8 !important;
+    color: #374151 !important;
+    text-transform: none !important;
+    font-weight: 600 !important;
+}
+
+.payment-fees-add-button {
+    height: 40px !important;
+    text-transform: none !important;
+    font-weight: 600 !important;
+    border-radius: 8px !important;
+    box-shadow: none !important;
+}
+
+
+/* ======================================================
+   SUMMARY
+   ====================================================== */
+
+.payment-fees-summary {
+    display: flex;
+    align-items: center;
+    min-height: 92px;
+    margin-bottom: 20px;
+    padding: 20px 24px;
+    background: #ffffff;
+    border: 1px solid #e6e9ef;
+    border-radius: 12px;
+}
+
+.payment-fees-summary-item {
+    min-width: 140px;
+}
+
+.payment-fees-summary-label {
+    color: #737b8c !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+}
+
+.payment-fees-summary-value {
+    margin-top: 4px !important;
+    color: #172033;
+    font-size: 24px !important;
+    font-weight: 700 !important;
+}
+
+.payment-fees-active-value {
+    color: #18864b !important;
+}
+
+.payment-fees-summary-divider {
+    width: 1px;
+    height: 44px;
+    margin: 0 28px;
+    background: #e7eaf0;
+}
+
+
+/* ======================================================
+   FILTER CARD
+   ====================================================== */
+
+.payment-fees-filter-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 16px;
+    padding: 12px;
+    border: 1px solid #e6e9ef;
+    border-radius: 12px !important;
+    box-shadow: none !important;
+}
+
+.payment-fees-search {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 560px;
+}
+
+.payment-fees-search input {
+    width: 100%;
+    height: 40px;
+    padding: 0 14px 0 42px;
+    border: 1px solid #dfe3ea;
+    border-radius: 8px;
+    outline: none;
+    color: #172033;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+    box-sizing: border-box;
+}
+
+.payment-fees-search input::placeholder {
+    color: #9aa1ae;
+}
+
+.payment-fees-search input:focus {
+    border-color: #5572dc;
+    box-shadow: 0 0 0 3px rgba(85, 114, 220, 0.10);
+}
+
+.payment-fees-search-icon {
+    position: absolute;
+    left: 13px;
+    color: #8a93a3;
+    font-size: 20px !important;
+    pointer-events: none;
+}
+
+.payment-fees-status-filter {
+    min-width: 170px !important;
+}
+
+
+/* ======================================================
+   TABLE
+   ====================================================== */
+
+.payment-fees-table-card {
+    overflow: hidden;
+    border: 1px solid #e6e9ef;
+    border-radius: 12px !important;
+    box-shadow: none !important;
+}
+
+.payment-fees-table {
+    min-width: 1050px;
+}
+
+.payment-fees-table thead th {
+    background: #f8f9fb;
+    border-bottom: 1px solid #e4e7ed;
+    color: #687184;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+}
+
+.payment-fees-table tbody td {
+    border-bottom: 1px solid #edf0f4;
+    color: #303747;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.payment-fees-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.payment-fees-table tbody tr:hover {
+    background: #fafbfc;
+}
+
+
+/* ======================================================
+   TABLE CONTENT
+   ====================================================== */
+
+.payment-fees-code {
+    color: #3157d5 !important;
+    font-size: 12px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.02em;
+}
+
+.payment-fees-name {
+    margin-top: 3px !important;
+    color: #202637 !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+}
+
+.payment-fees-description {
+    max-width: 260px;
+    overflow: hidden;
+    color: #70798a !important;
+    font-size: 13px !important;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.payment-fees-amount {
+    color: #202637 !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    white-space: nowrap;
+}
+
+.payment-fees-date {
+    color: #687184 !important;
+    font-size: 13px !important;
+    white-space: nowrap;
+}
+
+.payment-fees-version {
+    background: #f1f3f7 !important;
+    color: #596273 !important;
+    font-weight: 600 !important;
+}
+
+
+/* ======================================================
+   STATUS
+   ====================================================== */
+
+.payment-fees-status-active {
+    background: #e8f7ef !important;
+    color: #16824a !important;
+    font-weight: 600 !important;
+}
+
+.payment-fees-status-inactive {
+    background: #f1f2f4 !important;
+    color: #737b88 !important;
+    font-weight: 600 !important;
+}
+
+
+/* ======================================================
+   ACTIONS
+   ====================================================== */
+
+.payment-fees-action-button {
+    color: #596273 !important;
+}
+
+.payment-fees-action-button:hover {
+    background: #eef3ff !important;
+    color: #3157d5 !important;
+}
+
+.payment-fees-delete-button {
+    color: #737b88 !important;
+}
+
+.payment-fees-delete-button:hover {
+    background: #fff0f0 !important;
+    color: #d33a3a !important;
+}
+
+
+/* ======================================================
+   LOADING
+   ====================================================== */
+
+.payment-fees-loading {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+
+/* ======================================================
+   EMPTY
+   ====================================================== */
+
+.payment-fees-empty {
+    min-height: 330px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 6px;
+}
+
+.payment-fees-empty > svg {
+    margin-bottom: 8px;
+    color: #a0a8b7;
+    font-size: 42px;
+}
+
+
+/* ======================================================
+   DIALOG
+   ====================================================== */
+
+.payment-fees-dialog-title {
+    color: #172033 !important;
+    font-size: 20px !important;
+    font-weight: 700 !important;
+}
+
+.payment-fees-dialog-subtitle {
+    margin-top: 3px !important;
+    color: #737b8c !important;
+    font-size: 13px !important;
+}
+
+
+/* ======================================================
+   ACTIVE SETTING
+   ====================================================== */
+
+.payment-fees-active-setting {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 16px;
+    border: 1px solid #e4e7ed;
+    border-radius: 10px;
+    background: #fafbfc;
+}
+
+
+/* ======================================================
+   RESPONSIVE
+   ====================================================== */
+
+@media (max-width: 900px) {
+
+    .payment-fees-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .payment-fees-header > div:last-child {
+        width: 100%;
+    }
+
+    .payment-fees-refresh-button,
+    .payment-fees-add-button {
+        flex: 1;
+    }
+
+    .payment-fees-filter-card {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .payment-fees-search {
+        max-width: none;
+    }
+
+    .payment-fees-status-filter {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .payment-fees-page {
+        padding-bottom: 20px;
+    }
+
+    .payment-fees-title {
+        font-size: 23px !important;
+    }
+
+    .payment-fees-subtitle {
+        font-size: 13px !important;
+    }
+
+    .payment-fees-summary {
+        padding: 16px;
+    }
+
+    .payment-fees-summary-item {
+        min-width: 0;
+        flex: 1;
+    }
+
+    .payment-fees-summary-divider {
+        margin: 0 12px;
+    }
+
+    .payment-fees-summary-value {
+        font-size: 20px !important;
+    }
+
+    .payment-fees-header > div:last-child {
+        display: flex;
+        flex-direction: column;
+    }
+
+}

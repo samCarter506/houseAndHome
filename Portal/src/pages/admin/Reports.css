@@ -1,0 +1,34 @@
+.hh-reports-page { padding: 28px; background: #f6f9fc; min-height: 100%; box-sizing: border-box; }
+.hh-reports-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 25px; }
+.hh-reports-header h4 { color: #102a43; font-size: 27px; font-weight: 800; }
+.hh-reports-header p { color: #607d8b; margin-top: 7px; font-size: 13px; }
+.hh-reports-heading-icon { font-size: 42px !important; color: #1976d2; background: #eaf4ff; border-radius: 13px; padding: 9px; box-sizing: content-box; }
+.hh-reports-filter-card, .hh-reports-table-card { border: 1px solid #e7edf4; border-radius: 14px !important; background: #fff; }
+.hh-reports-filter-card { margin-bottom: 25px; }
+.hh-reports-filter-card .MuiCardContent-root { padding: 22px !important; }
+.hh-reports-section-title { color: #102a43; font-size: 17px !important; font-weight: 750 !important; margin-bottom: 16px !important; }
+.hh-reports-generate { min-height: 55px; text-transform: none !important; font-weight: 700 !important; border-radius: 9px !important; }
+.hh-reports-results-heading { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 14px; }
+.hh-reports-results-heading .hh-reports-section-title { margin-bottom: 2px !important; }
+.hh-reports-count, .hh-reports-footnote { color: #8293a4 !important; font-size: 12px !important; }
+.hh-reports-actions { display: flex; gap: 9px; }
+.hh-reports-actions button { text-transform: none; border-radius: 8px; }
+.hh-reports-table-card { overflow: hidden; }
+.hh-reports-table-card .MuiTableCell-head { color: #334e68; background: #f5f8fc; font-weight: 700; white-space: nowrap; }
+.hh-reports-table-card .MuiTableCell-body { color: #486581; font-size: 13px; }
+.hh-reports-loading, .hh-reports-empty { min-height: 220px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 14px; color: #8293a4; }
+.hh-reports-footnote { margin-top: 12px !important; }
+.hh-reports-alert { margin-bottom: 18px; }
+@media (max-width: 700px) {
+    .hh-reports-page { padding: 16px; }
+    .hh-reports-header { align-items: flex-start; }
+    .hh-reports-header h4 { font-size: 23px; }
+    .hh-reports-results-heading { align-items: flex-start; flex-direction: column; }
+    .hh-reports-actions { width: 100%; }
+    .hh-reports-actions button { flex: 1; }
+}
+@media print {
+    .hh-reports-page { padding: 0; background: #fff; }
+    .hh-reports-filter-card, .hh-reports-actions, .hh-reports-heading-icon, .hh-reports-footnote { display: none !important; }
+    .hh-reports-table-card { border: 0; }
+}

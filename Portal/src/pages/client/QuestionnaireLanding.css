@@ -1,0 +1,1245 @@
+/* =========================================================
+   HOUSE & HOME — QUESTIONNAIRE LANDING
+   Premium Navy / Blue / Gold Theme
+   ========================================================= */
+
+:root {
+    /* Brand */
+    --questionnaire-primary: #0b63ce;
+    --questionnaire-primary-dark: #064a9e;
+    --questionnaire-primary-light: #149be8;
+
+    /* Accent */
+    --questionnaire-accent: #f4b942;
+    --questionnaire-accent-light: #ffd978;
+
+    /* Surfaces */
+    --questionnaire-surface: #ffffff;
+    --questionnaire-background: #f5f9fd;
+    --questionnaire-soft-blue: #eaf6ff;
+    --questionnaire-soft-navy: #edf3f8;
+
+    /* Text */
+    --questionnaire-text: #082032;
+    --questionnaire-text-light: #29465b;
+    --questionnaire-muted: #617788;
+
+    /* Borders */
+    --questionnaire-border: rgba(8, 32, 50, 0.09);
+    --questionnaire-blue-border: rgba(11, 99, 206, 0.16);
+
+    /* Shadows */
+    --questionnaire-shadow:
+        0 12px 35px rgba(8, 32, 50, 0.07);
+
+    --questionnaire-shadow-hover:
+        0 22px 50px rgba(8, 32, 50, 0.13);
+
+    /* Radius */
+    --questionnaire-radius: 24px;
+    --questionnaire-radius-lg: 32px;
+}
+
+
+/* =========================================================
+   PAGE
+   ========================================================= */
+
+.questionnaire-landing {
+    min-height: 100vh;
+    background: var(--questionnaire-background);
+    color: var(--questionnaire-text);
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.questionnaire-hero {
+    position: relative;
+    padding: 92px 0 105px;
+    overflow: hidden;
+
+    color: #ffffff;
+
+    background:
+        radial-gradient(
+            circle at 88% 15%,
+            rgba(20, 155, 232, 0.30),
+            transparent 28%
+        ),
+        radial-gradient(
+            circle at 10% 100%,
+            rgba(244, 185, 66, 0.13),
+            transparent 25%
+        ),
+        linear-gradient(
+            135deg,
+            #071d2d 0%,
+            #083c68 38%,
+            #0b63ce 75%,
+            #149be8 100%
+        );
+}
+
+
+/* Large decorative circle */
+
+.questionnaire-hero::before {
+    content: "";
+    position: absolute;
+
+    width: 500px;
+    height: 500px;
+
+    right: -230px;
+    top: -250px;
+
+    border-radius: 50%;
+
+    border: 80px solid rgba(255, 255, 255, 0.055);
+
+    pointer-events: none;
+}
+
+
+/* Small decorative circle */
+
+.questionnaire-hero::after {
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    left: -100px;
+    bottom: -130px;
+
+    border-radius: 50%;
+
+    background: rgba(20, 155, 232, 0.09);
+
+    pointer-events: none;
+}
+
+
+.questionnaire-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+
+/* =========================================================
+   AI BADGE
+   ========================================================= */
+
+.questionnaire-badge {
+    width: fit-content !important;
+
+    min-height: 36px;
+
+    padding: 4px 14px !important;
+
+    border-radius: 999px !important;
+
+    color: var(--questionnaire-accent-light) !important;
+
+    background:
+        rgba(244, 185, 66, 0.12) !important;
+
+    border:
+        1px solid rgba(244, 185, 66, 0.30) !important;
+
+    font-size: 0.82rem !important;
+
+    font-weight: 800 !important;
+
+    letter-spacing: 0.02em;
+
+    backdrop-filter: blur(10px);
+}
+
+
+.questionnaire-badge .MuiChip-icon {
+    color: var(--questionnaire-accent) !important;
+}
+
+
+/* =========================================================
+   HERO TITLE
+   ========================================================= */
+
+.questionnaire-hero-title {
+    max-width: 780px;
+
+    margin-top: 5px !important;
+
+    font-size:
+        clamp(3rem, 6vw, 5.4rem) !important;
+
+    line-height: 0.98 !important;
+
+    letter-spacing: -0.055em !important;
+
+    font-weight: 900 !important;
+
+    color: #ffffff;
+}
+
+
+.questionnaire-hero-title span {
+    display: block;
+
+    margin-top: 3px;
+
+    color: var(--questionnaire-accent-light);
+
+    text-shadow:
+        0 4px 25px rgba(244, 185, 66, 0.15);
+}
+
+
+/* =========================================================
+   HERO DESCRIPTION
+   ========================================================= */
+
+.questionnaire-hero-description {
+    max-width: 660px;
+
+    color:
+        rgba(255, 255, 255, 0.76) !important;
+
+    font-size: 1.08rem !important;
+
+    line-height: 1.8 !important;
+}
+
+
+/* =========================================================
+   PRIMARY BUTTON
+   ========================================================= */
+
+.questionnaire-primary-button {
+    min-height: 54px;
+
+    padding: 0 27px !important;
+
+    border-radius: 14px !important;
+
+    text-transform: none !important;
+
+    font-weight: 800 !important;
+
+    color: #082032 !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--questionnaire-accent-light),
+            var(--questionnaire-accent)
+        ) !important;
+
+    box-shadow:
+        0 12px 30px
+        rgba(244, 185, 66, 0.26) !important;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        filter 0.25s ease !important;
+}
+
+
+.questionnaire-primary-button:hover {
+    filter: brightness(1.04);
+
+    transform:
+        translateY(-3px);
+
+    box-shadow:
+        0 17px 38px
+        rgba(244, 185, 66, 0.38) !important;
+}
+
+
+/* =========================================================
+   SECONDARY BUTTON
+   ========================================================= */
+
+.questionnaire-secondary-button {
+    min-height: 54px;
+
+    padding: 0 17px !important;
+
+    border-radius: 14px !important;
+
+    color:
+        rgba(255, 255, 255, 0.82) !important;
+
+    text-transform: none !important;
+
+    font-weight: 700 !important;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease !important;
+}
+
+
+.questionnaire-secondary-button:hover {
+    color: #ffffff !important;
+
+    background:
+        rgba(255, 255, 255, 0.08) !important;
+}
+
+
+/* =========================================================
+   TRUST INDICATORS
+   ========================================================= */
+
+.questionnaire-trust-list {
+    color:
+        rgba(255, 255, 255, 0.68);
+
+    font-size: 0.87rem;
+}
+
+
+.questionnaire-trust-list .MuiSvgIcon-root {
+    width: 18px;
+    height: 18px;
+
+    color: var(--questionnaire-primary-light);
+}
+
+
+.questionnaire-trust-list .MuiTypography-root {
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   HERO DREAM HOME CARD
+   ========================================================= */
+
+.questionnaire-hero-card {
+    position: relative;
+
+    z-index: 2;
+
+    min-height: 390px;
+
+    padding: 38px;
+
+    overflow: hidden;
+
+    border-radius:
+        var(--questionnaire-radius-lg);
+
+    border:
+        1px solid rgba(255, 255, 255, 0.15);
+
+    color: #ffffff;
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 255, 255, 0.15),
+            rgba(255, 255, 255, 0.055)
+        );
+
+    box-shadow:
+        0 30px 70px
+        rgba(0, 0, 0, 0.24);
+
+    backdrop-filter:
+        blur(18px);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+
+.questionnaire-hero-card:hover {
+    transform:
+        translateY(-6px);
+
+    box-shadow:
+        0 38px 80px
+        rgba(0, 0, 0, 0.28);
+}
+
+
+/* Glow */
+
+.hero-card-glow {
+    position: absolute;
+
+    width: 280px;
+    height: 280px;
+
+    right: -120px;
+    top: -120px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(20, 155, 232, 0.26);
+}
+
+
+/* Gold glow */
+
+.questionnaire-hero-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 140px;
+    height: 140px;
+
+    bottom: -90px;
+    left: -70px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(244, 185, 66, 0.12);
+}
+
+
+/* =========================================================
+   HERO HOUSE ICON
+   ========================================================= */
+
+.hero-house-icon {
+    position: relative;
+
+    display: grid;
+
+    place-items: center;
+
+    width: 68px;
+    height: 68px;
+
+    margin-bottom: 27px;
+
+    border-radius: 19px;
+
+    color: #082032;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #dff4ff
+        );
+
+    box-shadow:
+        0 12px 28px
+        rgba(0, 0, 0, 0.16);
+}
+
+
+.hero-house-icon .MuiSvgIcon-root {
+    font-size: 39px;
+}
+
+
+/* =========================================================
+   HERO CARD CONTENT
+   ========================================================= */
+
+.hero-card-title,
+.hero-card-text,
+.hero-card-lines,
+.questionnaire-hero-card > .MuiStack-root {
+    position: relative;
+
+    z-index: 3;
+}
+
+
+.hero-card-title {
+    color: #ffffff !important;
+
+    letter-spacing:
+        -0.035em !important;
+}
+
+
+.hero-card-text {
+    max-width: 400px;
+
+    margin-top: 10px !important;
+
+    color:
+        rgba(255, 255, 255, 0.74) !important;
+
+    line-height: 1.7 !important;
+}
+
+
+/* =========================================================
+   HERO PROGRESS LINES
+   ========================================================= */
+
+.hero-card-lines {
+    display: flex;
+
+    gap: 7px;
+
+    margin-top: 26px;
+}
+
+
+.hero-card-lines div {
+    height: 5px;
+
+    border-radius: 999px;
+
+    background:
+        rgba(255, 255, 255, 0.20);
+}
+
+
+.hero-card-lines div:nth-child(1) {
+    width: 45%;
+
+    background:
+        var(--questionnaire-accent);
+}
+
+
+.hero-card-lines div:nth-child(2) {
+    width: 25%;
+
+    background:
+        var(--questionnaire-primary-light);
+}
+
+
+.hero-card-lines div:nth-child(3) {
+    width: 15%;
+}
+
+
+/* Hero card typography */
+
+.questionnaire-hero-card .MuiTypography-root {
+    color:
+        rgba(255, 255, 255, 0.82);
+}
+
+
+.questionnaire-hero-card
+.MuiTypography-h4 {
+    color: #ffffff !important;
+}
+
+
+/* =========================================================
+   GENERAL SECTIONS
+   ========================================================= */
+
+.questionnaire-section,
+.how-it-works-section,
+.questionnaire-cta-section {
+    padding: 105px 0;
+}
+
+
+/* Section title */
+
+.section-heading h2,
+.section-heading .MuiTypography-h3 {
+    color:
+        var(--questionnaire-text);
+
+    letter-spacing:
+        -0.04em !important;
+}
+
+
+/* Section description */
+
+.section-heading .MuiTypography-root {
+    color:
+        var(--questionnaire-muted) !important;
+
+    line-height:
+        1.75 !important;
+}
+
+
+/* =========================================================
+   FEATURES SECTION
+   ========================================================= */
+
+.questionnaire-section {
+    position: relative;
+
+    background:
+        var(--questionnaire-background);
+}
+
+
+/* subtle background glow */
+
+.questionnaire-section::before {
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    top: 0;
+    right: -180px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(20, 155, 232, 0.035);
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   FEATURE CARDS
+   ========================================================= */
+
+.feature-card {
+    position: relative;
+
+    height: 100%;
+
+    overflow: hidden;
+
+    border-radius:
+        var(--questionnaire-radius) !important;
+
+    border:
+        1px solid
+        var(--questionnaire-border) !important;
+
+    background:
+        var(--questionnaire-surface) !important;
+
+    box-shadow:
+        var(--questionnaire-shadow) !important;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+.feature-card::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    right: 0;
+    top: 0;
+
+    height: 4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            var(--questionnaire-primary),
+            var(--questionnaire-primary-light)
+        );
+
+    transform:
+        scaleX(0);
+
+    transform-origin: left;
+
+    transition:
+        transform 0.3s ease;
+}
+
+
+.feature-card:hover::before {
+    transform:
+        scaleX(1);
+}
+
+
+.feature-card:hover {
+    transform:
+        translateY(-8px);
+
+    border-color:
+        var(--questionnaire-blue-border) !important;
+
+    box-shadow:
+        var(--questionnaire-shadow-hover) !important;
+}
+
+
+/* =========================================================
+   FEATURE CONTENT
+   ========================================================= */
+
+.feature-card-content {
+    height: 100%;
+
+    padding: 31px !important;
+}
+
+
+.feature-icon {
+    display: grid;
+
+    place-items: center;
+
+    width: 60px;
+    height: 60px;
+
+    margin-bottom: 23px;
+
+    border-radius: 17px;
+
+    color:
+        var(--questionnaire-primary);
+
+    background:
+        linear-gradient(
+            135deg,
+            #eaf6ff,
+            #f4f9fd
+        );
+
+    border:
+        1px solid
+        rgba(11, 99, 206, 0.09);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+
+.feature-card:hover .feature-icon {
+    transform:
+        scale(1.06);
+
+    background:
+        linear-gradient(
+            135deg,
+            #dff1ff,
+            #edf8ff
+        );
+}
+
+
+.feature-icon .MuiSvgIcon-root {
+    font-size: 31px;
+}
+
+
+.feature-card h6 {
+    color:
+        var(--questionnaire-text);
+}
+
+
+.feature-description {
+    margin-top: 10px !important;
+
+    color:
+        var(--questionnaire-muted) !important;
+
+    line-height:
+        1.7 !important;
+}
+
+
+/* =========================================================
+   HOW IT WORKS
+   ========================================================= */
+
+.how-it-works-section {
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        #ffffff;
+}
+
+
+/* Dot pattern */
+
+.how-it-works-section::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+        radial-gradient(
+            rgba(11, 99, 206, 0.09) 1px,
+            transparent 1px
+        );
+
+    background-size:
+        28px 28px;
+
+    opacity:
+        0.35;
+
+    pointer-events:
+        none;
+}
+
+
+.how-it-works-section
+> .MuiContainer-root {
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   STEP CARDS
+   ========================================================= */
+
+.step-card {
+    position: relative;
+
+    height: 100%;
+
+    padding: 28px;
+
+    border-radius:
+        var(--questionnaire-radius);
+
+    border:
+        1px solid
+        var(--questionnaire-border);
+
+    background:
+        rgba(255, 255, 255, 0.92);
+
+    box-shadow:
+        0 8px 28px
+        rgba(8, 32, 50, 0.045);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.step-card:hover {
+    transform:
+        translateY(-5px);
+
+    box-shadow:
+        0 18px 40px
+        rgba(8, 32, 50, 0.09);
+}
+
+
+/* =========================================================
+   STEP NUMBER
+   ========================================================= */
+
+.step-number {
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 58px;
+    height: 58px;
+
+    border-radius: 17px;
+
+    font-size:
+        1.15rem !important;
+
+    line-height: 1 !important;
+
+    font-weight:
+        900 !important;
+
+    letter-spacing:
+        0.04em;
+
+    color:
+        #ffffff !important;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--questionnaire-primary-dark),
+            var(--questionnaire-primary-light)
+        );
+
+    box-shadow:
+        0 10px 22px
+        rgba(11, 99, 206, 0.20);
+}
+
+
+.step-line {
+    width: 45px;
+
+    height: 4px;
+
+    margin-top: 18px;
+
+    border-radius: 999px;
+
+    background:
+        var(--questionnaire-accent);
+}
+
+
+/* Step title */
+
+.step-card h6 {
+    color:
+        var(--questionnaire-text);
+}
+
+
+/* Step description */
+
+.step-card .MuiTypography-body1 {
+    color:
+        var(--questionnaire-muted) !important;
+
+    line-height:
+        1.7 !important;
+}
+
+
+/* =========================================================
+   STEP CONNECTOR
+   ========================================================= */
+
+.step-connector {
+    position: absolute;
+
+    top: 43px;
+
+    right: -25px;
+
+    display: grid;
+
+    place-items: center;
+
+    width: 36px;
+    height: 36px;
+
+    border-radius: 50%;
+
+    color:
+        var(--questionnaire-primary);
+
+    background:
+        #ffffff;
+
+    border:
+        1px solid
+        rgba(11, 99, 206, 0.12);
+
+    box-shadow:
+        0 8px 20px
+        rgba(8, 32, 50, 0.10);
+
+    z-index: 5;
+}
+
+
+.step-connector .MuiSvgIcon-root {
+    font-size: 18px;
+}
+
+
+/* =========================================================
+   FINAL CTA
+   ========================================================= */
+
+.questionnaire-cta-section {
+    position: relative;
+
+    overflow: hidden;
+
+    color:
+        #ffffff;
+
+    background:
+        radial-gradient(
+            circle at 50% -20%,
+            rgba(20, 155, 232, 0.28),
+            transparent 40%
+        ),
+        radial-gradient(
+            circle at 90% 100%,
+            rgba(244, 185, 66, 0.10),
+            transparent 30%
+        ),
+        linear-gradient(
+            135deg,
+            #071d2d,
+            #083c68 55%,
+            #0b63ce
+        );
+}
+
+
+.questionnaire-cta-section::before {
+    content: "";
+
+    position: absolute;
+
+    width: 360px;
+    height: 360px;
+
+    right: -180px;
+    bottom: -220px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(255, 255, 255, 0.10);
+}
+
+
+.questionnaire-cta-section::after {
+    content: "";
+
+    position: absolute;
+
+    width: 150px;
+    height: 150px;
+
+    left: -75px;
+    top: -70px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(244, 185, 66, 0.07);
+}
+
+
+/* =========================================================
+   CTA ICON
+   ========================================================= */
+
+.cta-icon {
+    position: relative;
+
+    z-index: 2;
+
+    display: grid;
+
+    place-items: center;
+
+    width: 70px;
+    height: 70px;
+
+    border-radius: 20px;
+
+    color:
+        #082032;
+
+    background:
+        linear-gradient(
+            135deg,
+            var(--questionnaire-accent-light),
+            var(--questionnaire-accent)
+        );
+
+    box-shadow:
+        0 13px 30px
+        rgba(244, 185, 66, 0.22);
+}
+
+
+.cta-icon .MuiSvgIcon-root {
+    font-size: 34px;
+}
+
+
+/* CTA title */
+
+.questionnaire-cta-section h2 {
+    position: relative;
+
+    z-index: 2;
+
+    color:
+        #ffffff !important;
+
+    letter-spacing:
+        -0.04em !important;
+}
+
+
+/* CTA description */
+
+.questionnaire-cta-section
+.MuiTypography-body1 {
+    position: relative;
+
+    z-index: 2;
+
+    color:
+        rgba(255, 255, 255, 0.74) !important;
+
+    line-height:
+        1.75 !important;
+}
+
+
+/* CTA button */
+
+.questionnaire-cta-section
+.questionnaire-primary-button {
+    position: relative;
+
+    z-index: 2;
+}
+
+
+/* =========================================================
+   RESPONSIVE — TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .questionnaire-hero {
+        padding:
+            70px 0 80px;
+    }
+
+    .questionnaire-hero-title {
+        font-size:
+            clamp(3rem, 8vw, 4.4rem) !important;
+    }
+
+    .questionnaire-hero-card {
+        min-height:
+            auto;
+    }
+
+    .questionnaire-section,
+    .how-it-works-section,
+    .questionnaire-cta-section {
+        padding:
+            80px 0;
+    }
+
+    .step-connector {
+        display:
+            none;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE — MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .questionnaire-hero {
+        padding:
+            52px 0 65px;
+    }
+
+    .questionnaire-hero-title {
+        font-size:
+            2.85rem !important;
+
+        line-height:
+            1.01 !important;
+    }
+
+    .questionnaire-hero-description {
+        font-size:
+            1rem !important;
+
+        line-height:
+            1.7 !important;
+    }
+
+    .questionnaire-primary-button,
+    .questionnaire-secondary-button {
+        width:
+            100%;
+    }
+
+    .questionnaire-trust-list {
+        gap:
+            10px !important;
+    }
+
+    .questionnaire-hero-card {
+        padding:
+            28px;
+
+        border-radius:
+            25px;
+    }
+
+    .questionnaire-section,
+    .how-it-works-section,
+    .questionnaire-cta-section {
+        padding:
+            65px 0;
+    }
+
+    .section-heading .MuiTypography-h3 {
+        font-size:
+            2.2rem !important;
+    }
+
+    .feature-card-content {
+        padding:
+            27px !important;
+    }
+
+    .step-card {
+        padding:
+            25px;
+    }
+}
+
+
+/* =========================================================
+   REDUCE MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .feature-card,
+    .step-card,
+    .questionnaire-hero-card,
+    .feature-icon,
+    .questionnaire-primary-button {
+        transition:
+            none !important;
+    }
+}

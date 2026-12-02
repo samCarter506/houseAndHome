@@ -1,0 +1,489 @@
+/* =========================================
+   GALLERY CARD
+========================================= */
+
+.gallery-card {
+    position: relative;
+
+    width: 100%;
+    height: 100%;
+    min-height: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 18px !important;
+
+    background: #ffffff !important;
+
+    box-shadow:
+        0 4px 18px rgba(15, 23, 42, 0.05) !important;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #90caf9 !important;
+
+    box-shadow:
+        0 18px 40px rgba(15, 23, 42, 0.12) !important;
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.gallery-image-wrapper {
+    position: relative;
+
+    width: 100%;
+    height: 230px;
+    min-height: 230px;
+
+    overflow: hidden;
+
+    background: #e2e8f0;
+}
+
+.house-image {
+    width: 100% !important;
+    height: 100% !important;
+
+    display: block;
+
+    object-fit: cover !important;
+    object-position: center;
+
+    transition:
+        transform 0.6s ease,
+        filter 0.4s ease;
+}
+
+.gallery-card:hover .house-image {
+    transform: scale(1.06);
+}
+
+
+/* =========================================
+   IMAGE OVERLAY
+========================================= */
+
+.gallery-image-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(0, 0, 0, 0.05) 20%,
+            rgba(0, 0, 0, 0.5) 100%
+        );
+
+    opacity: 0.75;
+
+    pointer-events: none;
+
+    transition: opacity 0.3s ease;
+}
+
+.gallery-card:hover .gallery-image-overlay {
+    opacity: 0.9;
+}
+
+
+/* =========================================
+   BADGE
+========================================= */
+
+.house-badge {
+    position: absolute !important;
+
+    top: 16px;
+    left: 16px;
+
+    height: 30px !important;
+
+    padding: 0 12px !important;
+
+    border-radius: 20px !important;
+
+    background: #1976d2 !important;
+    color: #ffffff !important;
+
+    font-size: 0.72rem !important;
+    font-weight: 700 !important;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================================
+   FAVORITE
+========================================= */
+
+.favorite-button {
+    position: absolute !important;
+
+    top: 14px;
+    right: 14px;
+
+    width: 40px;
+    height: 40px;
+
+    background: rgba(255, 255, 255, 0.95) !important;
+
+    color: #10233c !important;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.12);
+
+    transition:
+        transform 0.25s ease,
+        background-color 0.25s ease,
+        color 0.25s ease;
+}
+
+.favorite-button:hover {
+    transform: scale(1.08);
+
+    background: #1976d2 !important;
+    color: #ffffff !important;
+}
+
+
+/* =========================================
+   IMAGE VIEW LABEL
+========================================= */
+
+.image-view-label {
+    position: absolute;
+
+    left: 18px;
+    bottom: 16px;
+
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    color: #ffffff;
+
+    font-size: 0.78rem;
+    font-weight: 600;
+
+    opacity: 0;
+
+    transform: translateY(8px);
+
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease;
+}
+
+.image-view-label svg {
+    width: 16px;
+    height: 16px;
+}
+
+.gallery-card:hover .image-view-label {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.gallery-card-content {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 24px !important;
+}
+
+
+/* =========================================
+   CATEGORY
+========================================= */
+
+.house-category {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #1976d2;
+
+    font-size: 0.72rem;
+    font-weight: 800;
+
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+}
+
+
+/* =========================================
+   TITLE
+========================================= */
+
+.house-title {
+    min-height: 52px;
+
+    margin: 0 0 18px !important;
+
+    color: #10233c;
+
+    font-size: 1.25rem !important;
+    font-weight: 800 !important;
+
+    line-height: 1.3 !important;
+
+    display: -webkit-box;
+  
+    -webkit-box-orient: vertical;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   FEATURES
+========================================= */
+
+.house-features {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 8px;
+
+    padding: 16px 0;
+
+    margin-bottom: 20px;
+
+    border-top: 1px solid #edf2f7;
+    border-bottom: 1px solid #edf2f7;
+}
+
+.house-feature {
+    display: flex;
+    align-items: center;
+
+    min-width: 0;
+
+    gap: 8px;
+}
+
+.feature-icon-wrapper {
+    width: 34px;
+    height: 34px;
+
+    min-width: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #e3f2fd;
+
+    color: #1976d2;
+}
+
+.feature-icon-wrapper svg {
+    width: 18px;
+    height: 18px;
+}
+
+.feature-value {
+    margin: 0 !important;
+
+    color: #10233c;
+
+    font-size: 0.9rem !important;
+    font-weight: 800 !important;
+
+    line-height: 1.2 !important;
+}
+
+.feature-label {
+    margin: 2px 0 0 !important;
+
+    color: #94a3b8;
+
+    font-size: 0.65rem !important;
+
+    line-height: 1.2 !important;
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.view-details-button {
+    margin-top: auto !important;
+
+    height: 44px;
+
+    border: 1.5px solid #1976d2 !important;
+    border-radius: 10px !important;
+
+    color: #1976d2 !important;
+
+    font-size: 0.8rem !important;
+    font-weight: 700 !important;
+
+    text-transform: none !important;
+
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease;
+}
+
+.view-details-button:hover {
+    background: #1976d2 !important;
+    color: #ffffff !important;
+
+    transform: translateY(-2px);
+}
+
+.view-details-button .MuiButton-endIcon {
+    transition: transform 0.25s ease;
+}
+
+.view-details-button:hover .MuiButton-endIcon {
+    transform: translateX(4px);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .gallery-image-wrapper {
+        height: 220px;
+        min-height: 220px;
+    }
+
+    .gallery-card-content {
+        padding: 22px !important;
+    }
+
+    .house-title {
+        font-size: 1.15rem !important;
+    }
+
+    .feature-icon-wrapper {
+        width: 32px;
+        height: 32px;
+
+        min-width: 32px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .gallery-card {
+        border-radius: 16px !important;
+    }
+
+    .gallery-image-wrapper {
+        height: 220px;
+        min-height: 220px;
+    }
+
+    .gallery-card-content {
+        padding: 20px !important;
+    }
+
+    .house-title {
+        min-height: auto;
+
+        margin-bottom: 16px !important;
+
+        font-size: 1.2rem !important;
+    }
+
+    .house-features {
+        gap: 6px;
+    }
+
+    .house-feature {
+        gap: 6px;
+    }
+
+    .feature-icon-wrapper {
+        width: 30px;
+        height: 30px;
+
+        min-width: 30px;
+    }
+
+    .feature-icon-wrapper svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .feature-value {
+        font-size: 0.82rem !important;
+    }
+
+    .feature-label {
+        font-size: 0.58rem !important;
+    }
+
+    .image-view-label {
+        display: none;
+    }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gallery-card,
+    .house-image,
+    .favorite-button,
+    .view-details-button,
+    .view-details-button .MuiButton-endIcon,
+    .image-view-label {
+        transition: none;
+    }
+
+    .gallery-card:hover {
+        transform: none;
+    }
+
+    .gallery-card:hover .house-image {
+        transform: none;
+    }
+
+}

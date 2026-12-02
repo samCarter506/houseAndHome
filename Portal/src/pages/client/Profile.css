@@ -1,0 +1,56 @@
+.hh-profile-page {
+    min-height: 70vh;
+    padding: 36px 24px 56px;
+    max-width: 1240px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+.hh-profile-heading { margin-bottom: 26px; }
+.hh-profile-heading h4 { color: #102a43; font-weight: 800; }
+.hh-profile-heading p { color: #607d8b; margin-top: 7px; }
+.hh-profile-card {
+    height: 100%;
+    border: 1px solid #e7edf4;
+    border-radius: 16px !important;
+    background: #fff;
+}
+.hh-profile-card .MuiCardContent-root { padding: 26px; }
+.hh-profile-avatar {
+    width: 66px; height: 66px; border-radius: 18px;
+    display: flex; align-items: center; justify-content: center;
+    background: #eaf4ff; color: #1976d2; margin-bottom: 16px;
+}
+.hh-profile-avatar svg { font-size: 34px; }
+.hh-profile-name { color: #102a43; font-size: 21px !important; font-weight: 800 !important; }
+.hh-profile-email { color: #607d8b; margin-top: 4px !important; }
+.hh-profile-detail {
+    display: flex; justify-content: space-between; gap: 16px;
+    padding: 12px 0; border-bottom: 1px solid #edf1f5;
+    font-size: 13px;
+}
+.hh-profile-detail span { color: #607d8b; }
+.hh-profile-detail strong { color: #102a43; text-align: right; overflow-wrap: anywhere; }
+.hh-security-heading { display: flex; align-items: center; gap: 14px; }
+.hh-security-heading h6 { color: #102a43; font-weight: 750; }
+.hh-security-heading p { color: #607d8b; margin-top: 4px; }
+.hh-security-icon {
+    width: 48px; height: 48px; display: grid; place-items: center;
+    border-radius: 13px; background: #eaf4ff; color: #1976d2;
+}
+.hh-password-form { display: flex; flex-direction: column; gap: 18px; }
+.hh-password-form button[type="submit"] {
+    align-self: flex-start; text-transform: none; font-weight: 700;
+    padding: 10px 22px; border-radius: 9px;
+}
+.hh-password-hint { color: #8293a4; font-size: 12px !important; margin-top: -8px !important; }
+.hh-profile-loading {
+    min-height: 60vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 14px;
+    color: #607d8b;
+}
+@media (max-width: 600px) {
+    .hh-profile-page { padding: 24px 14px 40px; }
+    .hh-profile-card .MuiCardContent-root { padding: 19px; }
+    .hh-profile-detail { flex-direction: column; gap: 5px; }
+    .hh-profile-detail strong { text-align: left; }
+}

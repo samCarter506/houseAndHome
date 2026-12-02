@@ -1,0 +1,61 @@
+.hh-admin-dashboard {
+    width: 100%;
+    min-height: 100%;
+    padding: 28px;
+    box-sizing: border-box;
+    background: #f6f9fc;
+}
+.hh-admin-dashboard-header {
+    display: flex; justify-content: space-between; align-items: center;
+    gap: 18px; margin-bottom: 26px;
+}
+.hh-admin-dashboard-header h4 {
+    color: #102a43; font-size: 27px; font-weight: 800;
+}
+.hh-admin-dashboard-header p {
+    color: #607d8b; margin-top: 7px; font-size: 13px;
+}
+.hh-admin-dashboard-header button {
+    text-transform: none; border-radius: 9px; white-space: nowrap;
+}
+.hh-admin-metrics { margin-bottom: 22px; }
+.hh-admin-metric, .hh-admin-panel {
+    height: 100%; border: 1px solid #e7edf4;
+    border-radius: 14px !important; background: #fff;
+}
+.hh-admin-metric .MuiCardContent-root, .hh-admin-panel .MuiCardContent-root {
+    padding: 22px !important;
+}
+.hh-admin-metric-top { display: flex; justify-content: space-between; align-items: center; gap: 14px; }
+.hh-admin-muted { color: #607d8b !important; font-size: 13px !important; }
+.hh-admin-metric-value { color: #102a43; font-size: 29px !important; font-weight: 800 !important; margin-top: 8px !important; }
+.hh-admin-helper { color: #8293a4 !important; font-size: 12px !important; margin-top: 5px !important; }
+.hh-admin-metric-icon { width: 48px !important; height: 48px !important; border-radius: 12px !important; }
+.hh-admin-panels { margin-bottom: 24px; }
+.hh-admin-panel-title { color: #102a43; font-size: 17px !important; font-weight: 750 !important; }
+.hh-admin-revenue { color: #102a43; font-size: 30px !important; font-weight: 800 !important; margin-top: 12px !important; }
+.hh-admin-divider { margin: 17px 0 !important; border-color: #edf1f5 !important; }
+.hh-admin-payment-list { display: flex; flex-direction: column; gap: 13px; }
+.hh-admin-payment-list > div { display: flex; align-items: center; gap: 10px; color: #607d8b; font-size: 13px; }
+.hh-admin-payment-list strong { margin-left: auto; color: #102a43; }
+.hh-admin-chart { height: 220px; display: flex; align-items: flex-end; justify-content: space-around; gap: 12px; padding-top: 12px; }
+.hh-admin-chart-column { height: 100%; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 7px; min-width: 0; }
+.hh-admin-chart-column .MuiTypography-root { color: #8293a4; font-size: 11px; }
+.hh-admin-chart-track { height: 155px; width: 100%; max-width: 42px; display: flex; align-items: flex-end; background: #f0f4f9; border-radius: 7px 7px 3px 3px; overflow: hidden; }
+.hh-admin-chart-bar { width: 100%; background: linear-gradient(180deg,#42a5f5,#1976d2); border-radius: 7px 7px 3px 3px; }
+.hh-admin-empty { min-height: 180px; display: grid; place-items: center; color: #8293a4; font-size: 13px; }
+.hh-admin-status-row { margin: 17px 0; }
+.hh-admin-status-row .MuiStack-root { margin-bottom: 7px; }
+.hh-admin-status-row .MuiTypography-root { color: #607d8b; font-size: 13px; }
+.hh-admin-status-row .MuiLinearProgress-root { height: 8px; border-radius: 8px; background: #edf2f7; }
+.hh-admin-quick-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+.hh-admin-quick-links button { text-transform: none; font-weight: 650; }
+.hh-admin-dashboard-loading { min-height: 65vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; color: #607d8b; }
+.hh-admin-dashboard-error { margin-bottom: 16px; }
+@media (max-width: 650px) {
+    .hh-admin-dashboard { padding: 16px; }
+    .hh-admin-dashboard-header { align-items: flex-start; flex-direction: column; }
+    .hh-admin-dashboard-header h4 { font-size: 23px; }
+    .hh-admin-dashboard-header button { width: 100%; }
+    .hh-admin-metric .MuiCardContent-root, .hh-admin-panel .MuiCardContent-root { padding: 17px !important; }
+}
