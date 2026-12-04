@@ -3,7 +3,7 @@
     "y": "^0.3.2"
   },
   "scripts": {
-    "build": "npm install --prefix Backend  && npm install --prefix Portal  &&npm install vite @vitejs/plugin-react --save-dev --prefix Portal && npm run build --prefix Portal  ",
-    "start":"npm run start --prefix Backend"
+    "build": "npm install --prefix Backend && npm install --include=dev --prefix Portal && npm run build --prefix Portal",
+    "start": "npm start --prefix Backend"
   }
 }

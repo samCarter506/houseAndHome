@@ -26,7 +26,7 @@ import {
 } from "@mui/icons-material";
 import { Link } from "react-router-dom";
 import { GetStats } from "../../Services/StatsApi";
-import "./dashboard.css";
+import "./Dashboard.css";
 
 const money = (amount, currency = "ZAR") =>
     new Intl.NumberFormat("en-ZA", {
