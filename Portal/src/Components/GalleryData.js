@@ -21,8 +21,7 @@ export const gallery = [
         garage: 2,
         floors: 2,
         badge: "Popular",
-        image: house1
-        //image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100223/house1.jpg"
+        image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100223/house1.jpg"
     },
 
     {
@@ -34,8 +33,7 @@ export const gallery = [
         garage: 2,
         floors: 1,
         badge: "New",
-        image: house7
-       // image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100219/house2.jpg"
+        image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100219/house2.jpg"
     },
 
     {
@@ -47,8 +45,7 @@ export const gallery = [
         garage: 3,
         floors: 2,
         badge: "Featured",
-          image: house2
-       // image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100223/house3.jpg"
+         image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100223/house3.jpg"
     },
 
     {
@@ -60,8 +57,7 @@ export const gallery = [
         garage: 4,
         floors: 2,
         badge: "Popular",
-        image: house3
-        //image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100223/house4.jpg"
+        image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100223/house4.jpg"
     },
 
     {
@@ -73,8 +69,7 @@ export const gallery = [
         garage: 2,
         floors: 1,
         badge: "New",
-          image: house10
-       // image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100221/house5.jpg"
+        image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100221/house5.jpg"
     },
 
     {
@@ -86,8 +81,7 @@ export const gallery = [
         garage: 2,
         floors: 1,
         badge: "Popular",
-          image: house6
-        //image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100221/house6.jpg"
+        image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100221/house6.jpg"
     },
 
     {
@@ -99,8 +93,7 @@ export const gallery = [
         garage: 1,
         floors: 1,
         badge: "Featured",
-          image: house5
-        //image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100229/house7.jpg"
+        image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100229/house7.jpg"
     },
 
     {
@@ -112,8 +105,7 @@ export const gallery = [
         garage: 2,
         floors: 2,
         badge: "New",
-        image: house8
-        //image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100228/house8.jpg"
+        image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100228/house8.jpg"
     },
 
     {
@@ -125,8 +117,7 @@ export const gallery = [
         garage: 3,
         floors: 2,
         badge: "Popular",
-          image: house9
-       // image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100223/house9.jpg"
+        image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100223/house9.jpg"
     },
 
     {
@@ -138,8 +129,7 @@ export const gallery = [
         garage: 2,
         floors: 2,
         badge: "Featured",
-        image: house5
-       // image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100226/house10.jpg"
+        image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100226/house10.jpg"
     },
 
     {
@@ -151,8 +141,7 @@ export const gallery = [
         garage: 2,
         floors: 1,
         badge: "New",
-        imgage:house12
-        //image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100230/house11.jpg"
+        image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100230/house11.jpg"
     },
 
     {
@@ -164,7 +153,6 @@ export const gallery = [
         garage: 3,
         floors: 2,
         badge: "Popular",
-         imgage:house4
-        //image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100227/house12.jpg"
+        image: "https://res.cloudinary.com/u68fyum8/image/upload/v1790100227/house12.jpg"
     }
 ];

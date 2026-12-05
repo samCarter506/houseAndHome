@@ -1,159 +1,131 @@
+
 const { createClient } = require("redis");
-const env =require('../config/envFile')
+const env = require("../config/envFile");
 
 // ======================================================
 // REDIS CONFIGURATION
 // ======================================================
 
-const REDIS_HOST =
-    env.REDIS_HOST || "127.0.0.1";
+// In production, REDIS_URL must come from Render.
+// Locally, localhost is allowed as a development fallback.
+const REDIS_URL =
+    env.REDIS_URL ||
+    (env.NODE_ENV !== "production"
+        ? "redis://127.0.0.1:6379"
+        : null);
 
-const REDIS_PORT =
-    env.REDIS_PORT || 6379;
+if (!REDIS_URL) {
+    throw new Error(
+        "REDIS_URL is missing. Configure it in Render Environment Variables."
+    );
+}
+
+// Generate a connection URL for a specific logical database.
+const getDatabaseUrl = (databaseNumber) => {
+    const url = new URL(REDIS_URL);
+
+    url.pathname = `/${databaseNumber}`;
+
+    return url.toString();
+};
 
 // ======================================================
 // REDIS CLIENTS
 // ======================================================
-  
-// ------------------------------------------------------
+
 // DB 0 - USERS
-// ------------------------------------------------------
-
 const userClient = createClient({
-    url: `redis://${REDIS_HOST}:${REDIS_PORT}/0`
+    url: getDatabaseUrl(0)
 });
 
-
-// ------------------------------------------------------
 // DB 1 - QUESTIONNAIRES
-// Templates / Sections / Questions
-// ------------------------------------------------------
-
 const questionnaireClient = createClient({
-    url: `redis://${REDIS_HOST}:${REDIS_PORT}/1`
+    url: getDatabaseUrl(1)
 });
 
-
-// ------------------------------------------------------
 // DB 2 - APPLICATIONS
-// ------------------------------------------------------
-
 const applicationClient = createClient({
-    url: `redis://${REDIS_HOST}:${REDIS_PORT}/2`
+    url: getDatabaseUrl(2)
 });
 
-
-// ------------------------------------------------------
 // DB 3 - HOUSE PLANS
-// ------------------------------------------------------
-
 const housePlanClient = createClient({
-    url: `redis://${REDIS_HOST}:${REDIS_PORT}/3`
+    url: getDatabaseUrl(3)
 });
-
 
 // ======================================================
 // ERROR HANDLING
 // ======================================================
 
 userClient.on("error", (err) => {
-    console.error(
-        "Redis DB0 Error:",
-        err
-    );
+    console.error("Redis DB0 Error - Users:", err.message);
 });
 
 questionnaireClient.on("error", (err) => {
-    console.error(
-        "Redis DB1 Error:",
-        err
-    );
+    console.error("Redis DB1 Error - Questionnaires:", err.message);
 });
 
 applicationClient.on("error", (err) => {
-    console.error(
-        "Redis DB2 Error:",
-        err
-    );
+    console.error("Redis DB2 Error - Applications:", err.message);
 });
 
 housePlanClient.on("error", (err) => {
-    console.error(
-        "Redis DB3 Error:",
-        err
-    );
+    console.error("Redis DB3 Error - HousePlans:", err.message);
 });
-
 
 // ======================================================
 // CONNECT REDIS
 // ======================================================
 
 const connectRedis = async () => {
+    const clients = [
+        {
+            client: userClient,
+            name: "DB0 - Users"
+        },
+        {
+            client: questionnaireClient,
+            name: "DB1 - Questionnaires"
+        },
+        {
+            client: applicationClient,
+            name: "DB2 - Applications"
+        },
+        {
+            client: housePlanClient,
+            name: "DB3 - HousePlans"
+        }
+    ];
 
     try {
+        await Promise.all(
+            clients.map(async ({ client, name }) => {
+                if (!client.isOpen) {
+                    await client.connect();
+                }
 
-        await Promise.all([
-
-            userClient.connect(),
-
-            questionnaireClient.connect(),
-
-            applicationClient.connect(),
-
-            housePlanClient.connect()
-
-        ]);
-
-        console.log(
-            "Redis DB0 Connected - Users"
+                console.log(`Redis ${name} Connected`);
+            })
         );
 
-        console.log(
-            "Redis DB1 Connected - Questionnaires"
-        );
-
-        console.log(
-            "Redis DB2 Connected - Applications"
-        );
-
-        console.log(
-            "Redis DB3 Connected - HousePlans"
-        );
+        console.log("All Redis databases connected successfully.");
 
     } catch (error) {
+        console.error("Redis connection failed:", error.message);
 
-        console.error(
-            "Redis connection error:",
-            error
-        );
-
-        process.exit(1);
-
+        // Let index.js handle the startup failure.
+        throw error;
     }
-
 };
-
-//======================================================
-//Stripe
-//======================================================
-
-
 
 // ======================================================
 // EXPORT
 // ======================================================
 
 module.exports = {
-
     userClient,
-
     questionnaireClient,
-
     applicationClient,
-
     housePlanClient,
-
     connectRedis
-
 };
