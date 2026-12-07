@@ -14,7 +14,7 @@ const envObj = {
 
     PORT: process.env.PORT || 9000,
 
-    // Support both names to avoid MongoDB variable mismatches.
+
     MONGODB_URI:
         process.env.MONGODB_URI || process.env.MONGODB_URL,
 
@@ -41,7 +41,8 @@ const envObj = {
     STRIPE_WEBHOOK_SECRET:
         process.env.STRIPE_WEBHOOK_SECRET,
 
-    NODE_ENV: process.env.NODE_ENV || "development"
+    NODE_ENV: process.env.NODE_ENV || "development",
+    REDIS_URL:process.env.REDIS_URL
 };
 
 
