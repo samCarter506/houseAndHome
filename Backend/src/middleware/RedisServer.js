@@ -1,4 +1,3 @@
-
 const { createClient } = require("redis");
 const env = require("../config/envFile");
 
