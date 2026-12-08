@@ -1,7 +1,6 @@
 {
-  "dependencies": {
-    "y": "^0.3.2"
-  },
+  "name": "houseandhome",
+  "version": "1.0.0",
   "scripts": {
     "build": "npm install --prefix Backend && npm install --include=dev --prefix Portal && npm run build --prefix Portal",
     "start": "npm start --prefix Backend"
