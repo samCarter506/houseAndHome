@@ -561,7 +561,7 @@ export default function HousePlans() {
                                     <Typography variant="h5" fontWeight={700}>
                                         {
                                             housePlans.filter(
-                                                plan => plan.Status === "Processing"
+                                                plan => plan.Status === "Approved"
                                             ).length
                                         }
                                     </Typography>
