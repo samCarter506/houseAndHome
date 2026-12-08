@@ -46,7 +46,7 @@ if (!DB_URL) {
 // =====================================================
 
 const allowedOrigins = [
-    env.FrontendURL
+    "https://dreamhouseplan.onrender.com"
 ].filter(Boolean);
 
 app.use(
